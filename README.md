@@ -2,6 +2,8 @@
 
 Frontend de **Nexus**, una plataforma de gestión de proyectos y tareas. Construido con **React 19 + Vite**, enrutado con **React Router 7** y estilos con **CSS custom** (modo claro/oscuro incluido).
 
+> 📖 **¿Acabas de formatear tu PC?** Consulta la [Guía de Restauración Rápida](GUIA_RESTAURACION.md) para levantarlo paso a paso.
+
 ## Puesta en marcha (desarrollo)
 
 Requisitos: **Node.js** y la **API de Nexus** corriendo en `http://localhost:8000` (ver `nexus-api/README.md`).
